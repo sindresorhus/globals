@@ -54,7 +54,7 @@
 		"nano-spawn": "^2.1.0",
 		"npm-run-all2": "^9.0.3",
 		"outdent": "^0.8.0",
-		"puppeteer": "^25.16.0",
+		"puppeteer": "^25.19.0",
 		"shelljs": "^0.10.0",
 		"type-fest": "^5.10.0",
 		"xo": "^5.0.1"
