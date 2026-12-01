@@ -792,6 +792,7 @@ export default {
 	prompt: false,
 	ProtectedAudience: false,
 	PublicKeyCredential: false,
+	pushManager: false,
 	PushManager: false,
 	PushSubscription: false,
 	PushSubscriptionOptions: false,

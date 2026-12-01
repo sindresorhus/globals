@@ -64,6 +64,7 @@
 		"MessageEvent": false,
 		"MessagePort": false,
 		"PaintWorkletGlobalScope": false,
+		"performance": false,
 		"port": false,
 		"QuotaExceededError": false,
 		"ReadableByteStreamController": false,
@@ -84,6 +85,7 @@
 		"UserActivation": false,
 		"WebAssembly": false,
 		"WorkletGlobalScope": false,
+		"WorkletPerformance": false,
 		"WritableStream": false,
 		"WritableStreamDefaultController": false,
 		"WritableStreamDefaultWriter": false
@@ -879,6 +881,7 @@
 		"prompt": false,
 		"ProtectedAudience": false,
 		"PublicKeyCredential": false,
+		"pushManager": false,
 		"PushManager": false,
 		"PushSubscription": false,
 		"PushSubscriptionOptions": false,
